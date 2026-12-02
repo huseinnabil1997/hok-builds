@@ -3,17 +3,12 @@ window.HOKCAMP_COMBOS = {
  "meta": {
   "sumber": "HoK Camp (camp.honorofkings.com), halaman detail hero > Pairings (API getherodataall: strategyData.combination)",
   "metrik": "Compatibility (%), satu-satunya angka yang diberikan; tanpa filter rank/server/periode",
-  "diambil": "2026-10-15",
+  "diambil": "2026-11-26",
   "jumlah": {
-   "duo": 172,
-   "trio": 148
+   "duo": 180,
+   "trio": 153
   },
-  "dilewati_tidak_ada_di_repo": [
-   "Annette",
-   "Butterfly",
-   "Florentino",
-   "Lorion"
-  ]
+  "dilewati_tidak_ada_di_repo": []
  },
  "duo": [
   {
@@ -109,6 +104,13 @@ window.HOKCAMP_COMBOS = {
   },
   {
    "h": [
+    "butterfly",
+    "yaria"
+   ],
+   "v": 3.74
+  },
+  {
+   "h": [
     "bai-qi",
     "dr-bian"
    ],
@@ -165,6 +167,13 @@ window.HOKCAMP_COMBOS = {
   },
   {
    "h": [
+    "butterfly",
+    "sun-bin"
+   ],
+   "v": 3.19
+  },
+  {
+   "h": [
     "hou-yi",
     "zhuangzi"
    ],
@@ -188,6 +197,13 @@ window.HOKCAMP_COMBOS = {
    "h": [
     "agudo",
     "guan-yu"
+   ],
+   "v": 3.03
+  },
+  {
+   "h": [
+    "florentino",
+    "guiguzi"
    ],
    "v": 3.03
   },
@@ -298,6 +314,13 @@ window.HOKCAMP_COMBOS = {
   },
   {
    "h": [
+    "florentino",
+    "liang"
+   ],
+   "v": 2.56
+  },
+  {
+   "h": [
     "arli",
     "dyadia"
    ],
@@ -375,6 +398,13 @@ window.HOKCAMP_COMBOS = {
   },
   {
    "h": [
+    "anette",
+    "di-renjie"
+   ],
+   "v": 2.37
+  },
+  {
+   "h": [
     "di-renjie",
     "sakeer"
    ],
@@ -398,6 +428,13 @@ window.HOKCAMP_COMBOS = {
    "h": [
     "fang",
     "lapulapu"
+   ],
+   "v": 2.31
+  },
+  {
+   "h": [
+    "anette",
+    "huang-zhong"
    ],
    "v": 2.31
   },
@@ -477,6 +514,13 @@ window.HOKCAMP_COMBOS = {
     "shouyue"
    ],
    "v": 2.12
+  },
+  {
+   "h": [
+    "dolia",
+    "lorion"
+   ],
+   "v": 2.11
   },
   {
    "h": [
@@ -725,14 +769,14 @@ window.HOKCAMP_COMBOS = {
   },
   {
    "h": [
-    "fang",
+    "augran",
     "sun-bin"
    ],
    "v": 1.8
   },
   {
    "h": [
-    "augran",
+    "fang",
     "sun-bin"
    ],
    "v": 1.8
@@ -897,6 +941,13 @@ window.HOKCAMP_COMBOS = {
     "shangguan"
    ],
    "v": 1.64
+  },
+  {
+   "h": [
+    "flowborn-tank",
+    "lorion"
+   ],
+   "v": 1.63
   },
   {
    "h": [
@@ -1592,6 +1643,14 @@ window.HOKCAMP_COMBOS = {
   },
   {
    "h": [
+    "florentino",
+    "guiguzi",
+    "wang-zhaojun"
+   ],
+   "v": 6.7
+  },
+  {
+   "h": [
     "lady-sun",
     "ming",
     "xuance"
@@ -1621,6 +1680,14 @@ window.HOKCAMP_COMBOS = {
     "yaria"
    ],
    "v": 6.63
+  },
+  {
+   "h": [
+    "butterfly",
+    "di-renjie",
+    "liu-shan"
+   ],
+   "v": 6.6
   },
   {
    "h": [
@@ -1800,6 +1867,14 @@ window.HOKCAMP_COMBOS = {
   },
   {
    "h": [
+    "anette",
+    "di-renjie",
+    "nakoruru"
+   ],
+   "v": 5.53
+  },
+  {
+   "h": [
     "lapulapu",
     "luban-no-7",
     "mi-yue"
@@ -1837,6 +1912,14 @@ window.HOKCAMP_COMBOS = {
     "zhuangzi"
    ],
    "v": 5.37
+  },
+  {
+   "h": [
+    "dolia",
+    "lorion",
+    "zilong"
+   ],
+   "v": 5.36
   },
   {
    "h": [
@@ -1901,6 +1984,14 @@ window.HOKCAMP_COMBOS = {
     "musashi"
    ],
    "v": 5.01
+  },
+  {
+   "h": [
+    "butterfly",
+    "erin",
+    "sun-bin"
+   ],
+   "v": 4.89
   },
   {
    "h": [
