@@ -3,7 +3,7 @@ window.HOKCAMP_COMBOS = {
  "meta": {
   "sumber": "HoK Camp (camp.honorofkings.com), halaman detail hero > Pairings (API getherodataall: strategyData.combination)",
   "metrik": "Compatibility (%), satu-satunya angka yang diberikan; tanpa filter rank/server/periode",
-  "diambil": "2026-11-26",
+  "diambil": "2026-12-03",
   "jumlah": {
    "duo": 180,
    "trio": 153
