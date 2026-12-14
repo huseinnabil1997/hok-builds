@@ -3,7 +3,7 @@ window.HOKCAMP_COMBOS = {
  "meta": {
   "sumber": "HoK Camp (camp.honorofkings.com), halaman detail hero > Pairings (API getherodataall: strategyData.combination)",
   "metrik": "Compatibility (%), satu-satunya angka yang diberikan; tanpa filter rank/server/periode",
-  "diambil": "2026-12-03",
+  "diambil": "2026-12-14",
   "jumlah": {
    "duo": 180,
    "trio": 153
@@ -398,15 +398,15 @@ window.HOKCAMP_COMBOS = {
   },
   {
    "h": [
-    "anette",
-    "di-renjie"
+    "di-renjie",
+    "sakeer"
    ],
    "v": 2.37
   },
   {
    "h": [
-    "di-renjie",
-    "sakeer"
+    "anette",
+    "di-renjie"
    ],
    "v": 2.37
   },
@@ -769,14 +769,14 @@ window.HOKCAMP_COMBOS = {
   },
   {
    "h": [
-    "augran",
+    "fang",
     "sun-bin"
    ],
    "v": 1.8
   },
   {
    "h": [
-    "fang",
+    "augran",
     "sun-bin"
    ],
    "v": 1.8
